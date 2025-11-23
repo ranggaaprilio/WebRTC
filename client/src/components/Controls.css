@@ -1,0 +1,53 @@
+.controls-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  display: flex;
+  justify-content: center;
+  z-index: 100;
+}
+
+.controls-wrapper {
+  display: flex;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  border-radius: 50px;
+}
+
+.control-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.control-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.control-btn.active {
+  background: rgba(234, 67, 53, 0.8);
+  border-color: rgba(234, 67, 53, 1);
+}
+
+.leave-btn {
+  background: rgba(234, 67, 53, 0.8);
+}
+
+.leave-btn:hover {
+  background: rgba(234, 67, 53, 1);
+  transform: scale(1.1) rotate(135deg);
+}
